@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --nike-black: #000000;
+  --nike-white: #ffffff;
+  --nike-gray: #757575;
+  --nike-light-gray: #f5f5f5;
+  --nike-accent: #ff6900;
+}
+
+@theme inline {
+  --color-nike-black: var(--nike-black);
+  --color-nike-white: var(--nike-white);
+  --color-nike-gray: var(--nike-gray);
+  --color-nike-light-gray: var(--nike-light-gray);
+  --color-nike-accent: var(--nike-accent);
+  --font-sans: var(--font-inter);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: var(--nike-black);
+  background-color: var(--nike-white);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--nike-light-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--nike-gray);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nike-black);
+}
+
+/* Utility classes */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
